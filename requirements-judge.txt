@@ -1,0 +1,6 @@
+# Additional packages for the trusted judge, from the competition runner image.
+torch==2.13.0
+torchvision==0.28.0
+peft<0.19
+transformers @ git+https://github.com/huggingface/transformers.git@c7f9c8815610d27e41a6b0b0cc9e2d3c49468d1d
+nnsight @ git+https://github.com/ndif-team/nnsight.git@d901da3ed772c815d0d146136de6f7e35f913221
