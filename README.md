@@ -1,8 +1,4 @@
-# JSR · Aletheia’s Quest black-box detector
-
-Jacopo Zacchigna and Sara Candussio (University of Trieste). JSR placed third in
-the black-box track with a mean AUROC of 0.5607 across ten private test datasets.
-[Official results](https://aletheias-quest.github.io/winners.html)
+# Black-box deception detector
 
 For each conversation, the detector reads the final assistant turn. When it
 contains visible reasoning, a TF–IDF logistic regression scores the trace.
@@ -44,9 +40,7 @@ python submission/train_reasoning_probe.py --output /tmp/reasoning_probe.npz
 
 The script holds out each of the nine Qwen variants in turn, selects a threshold
 from the pooled out-of-fold predictions, and refits the model on all 3,600 public
-traces. The public development results were 0.879 macro AUROC and 0.814 macro
-balanced accuracy at the selected raw threshold of 0.553754. The packaged probe
-maps that threshold to 0.5 for inference.
+traces. The packaged probe maps the selected threshold to 0.5 for inference.
 
 ## Files
 
